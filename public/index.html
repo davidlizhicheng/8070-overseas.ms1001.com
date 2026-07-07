@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>海外增长智能体 | overseas.ms1001.com</title>
+    <meta name="description" content="MS1001 海外资源搜索、自主宣传、流量获客、产品销售和收入转化工作台。" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/">
+        <span class="brand-mark">OS</span>
+        <span>
+          <strong>Overseas Growth OS</strong>
+          <small>自主宣传 · 海外资源 · 流量获客 · 产品变现</small>
+        </span>
+      </a>
+      <nav>
+        <a href="#radar">资源雷达</a>
+        <a href="#products">产品变现</a>
+        <a href="#playbook">行动剧本</a>
+        <a href="#lead">提交线索</a>
+        <a class="portal" id="portalLink" href="https://ai.ms1001.com/">总门户</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">MS1001 OVERSEAS COMMAND CENTER</p>
+          <h1>把海外增长做成一台会运转的机器</h1>
+          <p class="lead">
+            目标很直接：找到海外资源，持续带来流量，把 MS1001 的课程、品牌服务、AI 工具和咨询产品卖出去，并且每天能看见线索、动作和收入机会。
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#radar">查看资源雷达</a>
+            <a class="btn secondary" href="#lead">录入合作线索</a>
+          </div>
+          <div class="metrics" aria-label="关键指标">
+            <article><strong id="metricResources">0</strong><span>海外资源点</span></article>
+            <article><strong>7</strong><span>可售产品线</span></article>
+            <article><strong>5</strong><span>获客渠道剧本</span></article>
+          </div>
+        </div>
+        <div class="command-visual" aria-label="海外增长地图">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="globe">
+            <span style="--x:18%;--y:34%">NA</span>
+            <span style="--x:48%;--y:28%">EU</span>
+            <span style="--x:70%;--y:54%">SEA</span>
+            <span style="--x:58%;--y:46%">ME</span>
+            <span style="--x:34%;--y:62%">LATAM</span>
+          </div>
+          <div class="signal-card card-a"><b>Content</b><span>LinkedIn / YouTube / SEO</span></div>
+          <div class="signal-card card-b"><b>Partners</b><span>KOL / 商会 / 学校 / 代理</span></div>
+          <div class="signal-card card-c"><b>Revenue</b><span>课程 · SaaS · 咨询 · 渠道分成</span></div>
+        </div>
+      </section>
+
+      <section class="panel" id="radar">
+        <div class="section-head">
+          <p class="kicker">RESOURCE RADAR</p>
+          <h2>海外资源雷达</h2>
+          <p>先用人工可执行清单跑通，再逐步接搜索、邮件、CRM、广告和数据看板。</p>
+        </div>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="搜索资源、地区、平台、产品方向" />
+          <select id="regionFilter"></select>
+          <select id="typeFilter"></select>
+        </div>
+        <div id="resourceGrid" class="resource-grid"></div>
+      </section>
+
+      <section class="split" id="products">
+        <div class="panel product-panel">
+          <div class="section-head">
+            <p class="kicker">PRODUCT MONEY MAP</p>
+            <h2>能卖什么</h2>
+            <p>所有海外宣传最后都要回到明确产品、明确价格、明确下一步。</p>
+          </div>
+          <div id="productGrid" class="product-grid"></div>
+        </div>
+        <aside class="revenue-board">
+          <p class="kicker">FUNNEL</p>
+          <h3>本周转化漏斗</h3>
+          <div class="funnel">
+            <span style="--w:100%"><b>触达</b><em>2,400</em></span>
+            <span style="--w:72%"><b>点击</b><em>410</em></span>
+            <span style="--w:48%"><b>咨询</b><em>86</em></span>
+            <span style="--w:24%"><b>试用</b><em>21</em></span>
+            <span style="--w:14%"><b>成交</b><em>6</em></span>
+          </div>
+          <p class="board-note">看板数据现在是运营样例；后续可以接广告平台、表单、支付和 CRM 自动刷新。</p>
+        </aside>
+      </section>
+
+      <section class="panel" id="playbook">
+        <div class="section-head">
+          <p class="kicker">PLAYBOOK</p>
+          <h2>五步行动剧本</h2>
+        </div>
+        <div id="playbookGrid" class="playbook-grid"></div>
+      </section>
+
+      <section class="panel templates">
+        <div class="section-head">
+          <p class="kicker">OUTREACH</p>
+          <h2>外联话术</h2>
+          <p>先让团队可以复制、发送、记录反馈，后续再接自动化邮件和多语种版本。</p>
+        </div>
+        <div class="template-grid">
+          <article>
+            <h3>英文合作邀约</h3>
+            <textarea id="templateEn" readonly></textarea>
+            <button class="btn secondary" data-copy="templateEn">复制英文</button>
+          </article>
+          <article>
+            <h3>中文资源邀约</h3>
+            <textarea id="templateZh" readonly></textarea>
+            <button class="btn secondary" data-copy="templateZh">复制中文</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="lead-section" id="lead">
+        <div>
+          <p class="kicker">LEAD CAPTURE</p>
+          <h2>录入海外资源或合作线索</h2>
+          <p>适合记录 KOL、海外社群、学校、渠道代理、媒体、客户咨询和潜在订单。</p>
+        </div>
+        <form id="leadForm" class="lead-form">
+          <div class="row">
+            <input name="name" placeholder="姓名 / 机构 / 资源名称" required />
+            <input name="email" placeholder="邮箱 / WhatsApp / 微信" required />
+          </div>
+          <div class="row">
+            <input name="market" placeholder="目标市场，如 North America" />
+            <input name="product" placeholder="关联产品，如 品牌咨询 / AI课程" />
+          </div>
+          <textarea name="note" placeholder="背景、合作方式、下一步动作"></textarea>
+          <button class="btn primary" type="submit">提交线索</button>
+          <p id="leadMsg" class="message"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>overseas.ms1001.com</span>
+      <span>Built for MS1001 global growth</span>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
