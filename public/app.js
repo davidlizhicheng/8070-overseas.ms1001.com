@@ -14,7 +14,7 @@ const resources = [
 ];
 
 const products = [
-  { name: "品牌影响力名片网", url: "https://ip.ms1001.com/", price: "咨询 / 认证 / 榜单", desc: "适合企业、城市、人物品牌出海展示。" },
+  { name: "品牌网", url: "https://ip.ms1001.com/", price: "咨询 / 认证 / 榜单", desc: "全球品牌创新研究案例库 · 品牌影响力名片榜。" },
   { name: "AI 海报与广告图文设计师", url: "https://poster.ms1001.com/", price: "工具订阅 / 设计服务", desc: "多语种海报、封面、营销图，承接内容生产。" },
   { name: "企业制课网", url: "https://course.ms1001.com/", price: "课程定制 / 企业培训", desc: "把海外咨询需求转成课程交付。" },
   { name: "AI 招聘面试系统", url: "https://hr.ms1001.com/", price: "SaaS / 项目制", desc: "面向海外华人企业和校招场景。" },
